@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Robair Nashaat — Windows & Full-Stack Developer. Portfolio showcasing desktop utilities, C#/.NET applications, Python PySide systems, and web projects.">
+    <title>Robair Nashaat | Windows & Full-Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-robair">
+
+    <!-- ============ NAVBAR ============ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">R<span class="accent">N</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="portal-link"><i class="fas fa-users"></i> Team Portal</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+        <canvas id="particleCanvas"></canvas>
+        <div class="hero-content">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-name">Robair<br><span class="accent">Nashaat</span></h1>
+            <p class="hero-title" id="typedText" data-titles='["Windows & Desktop Dev", "Full-Stack Web Developer", "C# / .NET Vanguard", "Python & PySide Systems", "Agile Team Contributor"]'></p>
+            <p class="hero-location"><i class="fas fa-map-marker-alt"></i> Al Minya, Egypt</p>
+            <div class="hero-buttons">
+                <a href="https://www.linkedin.com/in/robair-nashaat-aa402037b/" target="_blank" class="btn btn-primary"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="https://github.com/BanditRN" target="_blank" class="btn btn-outline"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#projects" class="btn btn-outline"><i class="fas fa-rocket"></i> My Work</a>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+            <div class="mouse"><div class="wheel"></div></div>
+        </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">About <span class="accent">Me</span></h2>
+            <div class="about-grid">
+                <div class="about-text animate-on-scroll">
+                    <p>Dedicated <strong>Windows & Full-Stack Developer</strong> specializing in creating highly responsive desktop utilities, custom audio frameworks, and full-stack web platforms. Passionate about neat code, user experience, and desktop integrations.</p>
+                    <p>Experienced in writing robust systems using <strong>C#, C++, Python, and PHP</strong>. Developed custom desktop projects like <strong>Soundbox</strong>, demonstrating expert capability in PySide6/Qt for Python, multi-threading, and system sound architectures.</p>
+                    <p>Committed to continuous learning, building lightweight solutions, and active collaboration on developer teams.</p>
+                </div>
+                <div class="about-stats animate-on-scroll">
+                    <div class="stat-card glass-card">
+                        <span class="stat-number" data-count="15">0</span>
+                        <span class="stat-label">Projects Built</span>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <span class="stat-number" data-count="10">0</span>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <span class="stat-number" data-count="3">0</span>
+                        <span class="stat-label">Years Coding</span>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <span class="stat-number special">B+</span>
+                        <span class="stat-label">Graduation Project</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section-alt" id="skills">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Technical <span class="accent">Skills</span></h2>
+            <div class="skills-grid">
+
+                <div class="skill-card glass-card animate-on-scroll">
+                    <div class="skill-icon"><i class="fab fa-windows"></i></div>
+                    <h3>Desktop Development</h3>
+                    <div class="skill-tags">
+                        <span class="tag">C#</span><span class="tag">WPF</span><span class="tag">WinForms</span>
+                        <span class="tag">C++</span><span class="tag">Qt</span><span class="tag">PySide6</span>
+                        <span class="tag">Python Desktop</span><span class="tag">Windows API</span>
+                        <span class="tag">Multi-threading</span><span class="tag">GUI Design</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card animate-on-scroll">
+                    <div class="skill-icon"><i class="fas fa-globe"></i></div>
+                    <h3>Web & Backend</h3>
+                    <div class="skill-tags">
+                        <span class="tag">PHP</span><span class="tag">JavaScript</span><span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span><span class="tag">SQL</span><span class="tag">MySQL</span>
+                        <span class="tag">Node.js</span><span class="tag">REST APIs</span><span class="tag">AJAX</span>
+                        <span class="tag">Bootstrap</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card animate-on-scroll">
+                    <div class="skill-icon"><i class="fas fa-terminal"></i></div>
+                    <h3>Systems & Tooling</h3>
+                    <div class="skill-tags">
+                        <span class="tag">C</span><span class="tag">Python scripting</span><span class="tag">Git</span>
+                        <span class="tag">GitHub</span><span class="tag">Linux shell</span><span class="tag">SQLite</span>
+                        <span class="tag">Visual Studio</span><span class="tag">VS Code</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card animate-on-scroll">
+                    <div class="skill-icon"><i class="fas fa-users-gear"></i></div>
+                    <h3>Soft Skills</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Problem Solving</span><span class="tag">Team Collaboration</span>
+                        <span class="tag">Technical Writing</span><span class="tag">Agile Development</span>
+                        <span class="tag">Critical Thinking</span><span class="tag">Resourcefulness</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Professional <span class="accent">Experience</span></h2>
+            <div class="timeline">
+
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <h3>Freelance Desktop & Web Developer</h3>
+                            <span class="timeline-company">Self-Employed</span>
+                        </div>
+                        <div class="timeline-meta">
+                            <span><i class="fas fa-calendar"></i> Jul 2024 – Present</span>
+                            <span><i class="fas fa-location-dot"></i> Remote</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Architected and implemented <strong>custom desktop utilities</strong> in C# and Python, including advanced system integrations, hotkey mappings, and multi-device sound managers.</li>
+                            <li>Developed <strong>Soundbox</strong>, a customizable soundboard application in Python utilizing PySide6/Qt for a sleek and responsive UI with direct Windows audio subsystem routing.</li>
+                            <li>Engineered full-stack business web applications using <strong>PHP and MySQL</strong>, optimizing database queries for inventory control and invoicing software.</li>
+                            <li>Managed client software deployments, git repositories, and local database security hardening.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <h3>Desktop Software Development Trainee</h3>
+                            <span class="timeline-company">Information Technology Institute (ITI)</span>
+                        </div>
+                        <div class="timeline-meta">
+                            <span><i class="fas fa-calendar"></i> Jul 2024 – Sep 2024</span>
+                            <span><i class="fas fa-location-dot"></i> Minya, Egypt</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Completed intensive training in desktop software architecture, Windows application design patterns, C#, and relational database management.</li>
+                            <li>Developed automation scripts in Python to streamline repetitive software testing and installation tasks.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section-alt" id="projects">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">All <span class="accent">Projects</span></h2>
+
+            <div class="project-filters animate-on-scroll">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ai">AI / ML</button>
+                <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+                <button class="filter-btn" data-filter="systems">Systems</button>
+                <button class="filter-btn" data-filter="security">Security</button>
+                <button class="filter-btn" data-filter="desktop">Desktop / GUI</button>
+                <button class="filter-btn" data-filter="embedded">Embedded / IoT</button>
+                <button class="filter-btn" data-filter="tools">Tools & Utilities</button>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- ================================ -->
+                <!-- ========= AI / ML ============= -->
+                <!-- ================================ -->
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai security">
+                    <div class="project-badge">A+ Graduation Project</div>
+                    <h3>AiSecSys</h3>
+                    <p class="project-subtitle">AI Smart Security System for Sensitive Environments</p>
+                    <p class="project-desc">Comprehensive AI-driven security ecosystem combining computer vision with threat detection for real-time surveillance. Emotion detection and suspicious behavior identification using TensorFlow & OpenCV, Flask dashboard with Telegram-integrated alerting.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>TensorFlow</span><span>OpenCV</span><span>Flask</span>
+                    </div>
+                    <span class="project-date">Jul 2024 – Jul 2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai">
+                    <h3>GoldenHR</h3>
+                    <p class="project-subtitle">LLM Fine-Tuning for ATS Skill Inference</p>
+                    <p class="project-desc">Fine-tuned SmolLM2-360M using 4-bit QLoRA on a custom dataset of 113 technology-skill mappings achieving 92.9% token accuracy. Built a complete ATS prototype with Streamlit that infers implicit technology stacks from resumes.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Hugging Face</span><span>PEFT</span><span>QLoRA</span><span>Streamlit</span>
+                    </div>
+                    <span class="project-date">2026</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai">
+                    <h3>Menari</h3>
+                    <p class="project-subtitle">LLM Development from Scratch</p>
+                    <p class="project-desc">Multi-phased project implementing all core transformer components from scratch: tokenization, embedding, positional encoding, self-attention, feed-forward networks, layer normalization, and decoder-only architecture. Assembled a functional small-scale language model.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>NumPy</span>
+                    </div>
+                    <span class="project-date">Aug 2022 – Present</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai fullstack">
+                    <h3>Ghaymah Docs RAG API</h3>
+                    <p class="project-subtitle">Production RAG Pipeline</p>
+                    <p class="project-desc">Production-grade RAG API with a two-stage retrieval process: vector search using sentence-transformers followed by CrossEncoder re-ranking. Dockerized for cloud deployment with HTML-based quality visualization.</p>
+                    <div class="project-tech">
+                        <span>FastAPI</span><span>LangChain</span><span>sentence-transformers</span><span>Docker</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai">
+                    <h3>Genero Toolkit</h3>
+                    <p class="project-subtitle">Multi-Function AI Application</p>
+                    <p class="project-desc">Multi-functional AI toolkit: YouTube video summarization (T5-small), PDF question answering (MobileBERT), and sentiment analysis (BERTweet). Optimized for ~300MB footprint with Gradio UI.</p>
+                    <div class="project-tech">
+                        <span>Hugging Face</span><span>Gradio</span><span>T5</span><span>MobileBERT</span><span>BERTweet</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai security">
+                    <h3>AegisPhish</h3>
+                    <p class="project-subtitle">AI-Powered Phishing Email Detector</p>
+                    <p class="project-desc">Advanced phishing email detector using Random Forest and Gradient Boosting classifiers with comprehensive feature engineering: header analysis, content analysis, URL reputation scoring, and domain analysis.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Flask</span><span>Scikit-learn</span><span>Pandas</span><span>BeautifulSoup4</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai desktop">
+                    <h3>Image Processing & CV Suite</h3>
+                    <p class="project-subtitle">Desktop Computer Vision Application</p>
+                    <p class="project-desc">Comprehensive desktop application for image filters: low-pass, high-pass, mean, median, Roberts/Prewitt/Sobel edge detectors, morphological operations, Hough transform, and thresholding.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>OpenCV</span><span>Tkinter</span><span>NumPy</span>
+                    </div>
+                    <span class="project-date">2024</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai">
+                    <h3>Handwritten Digit Recognition</h3>
+                    <p class="project-subtitle">MNIST Neural Network Classifier</p>
+                    <p class="project-desc">Neural network model for handwritten digit classification achieving 93% accuracy on the MNIST dataset. Final project for Computer Vision course.</p>
+                    <div class="project-tech">
+                        <span>TensorFlow</span><span>Keras</span><span>NumPy</span><span>Matplotlib</span>
+                    </div>
+                    <span class="project-date">2024</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai">
+                    <h3>Loan Default Prediction</h3>
+                    <p class="project-subtitle">Data Preprocessing Pipeline</p>
+                    <p class="project-desc">Robust data preprocessing and feature engineering pipeline for the UCI German Credit dataset: data cleaning, one-hot encoding, StandardScaler normalization, and custom feature extraction.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Scikit-learn</span><span>Pandas</span>
+                    </div>
+                    <span class="project-date">2024</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai">
+                    <h3>Telegram Menari</h3>
+                    <p class="project-subtitle">Anonymous Chat Bot & Encrypted Logger</p>
+                    <p class="project-desc">Two applications: an anonymous Telegram relay bot forwarding messages without revealing identities, and a secure chat logger using AES-256 encryption for protected conversation storage.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Telegram Bot API</span><span>AES-256</span><span>Cryptography</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <!-- ================================ -->
+                <!-- ======= FULL-STACK ============ -->
+                <!-- ================================ -->
+
+                <div class="project-card glass-card animate-on-scroll" data-category="fullstack">
+                    <h3>Ka3boul CRM System</h3>
+                    <p class="project-subtitle">Full-Stack Business Platform</p>
+                    <p class="project-desc">Premium CRM platform for startups with universal Web & Desktop (Electron) experience. Features: real-time analytics dashboard, dynamic lead management, customer directory with VIP tracking, sales pipeline, and invoice management.</p>
+                    <div class="project-tech">
+                        <span>FastAPI</span><span>React.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Electron</span>
+                    </div>
+                    <span class="project-date">Mar 2026 – Present</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="fullstack">
+                    <h3>Islami</h3>
+                    <p class="project-subtitle">Full-Stack Islamic Mobile Application</p>
+                    <p class="project-desc">High-performance Islamic digital companion with full Arabic RTL UI: prayer tracking with statistics, GPS-accurate prayer times, Quran audio streaming, Qibla compass, Tasbih & Azkar, and Ummah social community.</p>
+                    <div class="project-tech">
+                        <span>Flutter/Dart</span><span>FastAPI</span><span>SQLAlchemy</span><span>JWT</span><span>Argon2</span>
+                    </div>
+                    <span class="project-date">2025 – Present</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="fullstack">
+                    <h3>Noura</h3>
+                    <p class="project-subtitle">Course Recommendation System</p>
+                    <p class="project-desc">Sophisticated recommendation engine for CSE students with dynamic scoring algorithms, exact & partial skill matching, user profiling with SQLite persistence, and externalized JSON data.</p>
+                    <div class="project-tech">
+                        <span>Java 17</span><span>Maven</span><span>SQLite</span><span>JUnit 5</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="security fullstack">
+                    <h3>httpx-gui</h3>
+                    <p class="project-subtitle">Cybersecurity Tool GUI</p>
+                    <p class="project-desc">Web-based GUI for the httpx CLI tool with real-time output via WebSocket, comprehensive flag integration, and cross-platform support.</p>
+                    <div class="project-tech">
+                        <span>FastAPI</span><span>React.js</span><span>WebSocket</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="fullstack">
+                    <div class="project-badge">Open Source</div>
+                    <h3>Nanocoder</h3>
+                    <p class="project-subtitle">CLI Coding Agent</p>
+                    <p class="project-desc">Contributing to a local-first CLI coding agent supporting multiple AI providers (Ollama, OpenRouter, LM Studio, Gemini) with tool calling, MCP server integration, and VS Code extension.</p>
+                    <div class="project-tech">
+                        <span>TypeScript</span><span>Node.js</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="fullstack">
+                    <h3>MixDarkoX</h3>
+                    <p class="project-subtitle">Tactical Task Management System</p>
+                    <p class="project-desc">Advanced, high-performance task management system with a tactical aesthetic. Unified interface for tracking directives, managing mission stages, and analyzing system telemetry across both Web and Terminal.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>FastAPI</span><span>HTML/CSS/JS</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="fullstack">
+                    <h3>Store</h3>
+                    <p class="project-subtitle">E-Commerce Web Application</p>
+                    <p class="project-desc">Modern e-commerce web application with product listing, shopping cart functionality, and user authentication & authorization built with ASP.NET Core MVC.</p>
+                    <div class="project-tech">
+                        <span>ASP.NET Core</span><span>C#</span><span>MVC</span><span>SQL Server</span>
+                    </div>
+                    <span class="project-date">2024</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="fullstack">
+                    <h3>TaskSchedulerApp</h3>
+                    <p class="project-subtitle">Web-Based Task Management</p>
+                    <p class="project-desc">Modern web application for task management and scheduling with CRUD operations, due dates, and an intuitive UI built with ASP.NET Core MVC.</p>
+                    <div class="project-tech">
+                        <span>ASP.NET Core</span><span>C#</span><span>MVC</span><span>Entity Framework</span>
+                    </div>
+                    <span class="project-date">2024</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="desktop">
+                    <div class="project-badge">Featured Project</div>
+                    <h3>Soundbox</h3>
+                    <p class="project-subtitle">Customizable Desktop Soundboard Application</p>
+                    <p class="project-desc">A feature-rich, high-performance desktop soundboard built with Python and PySide6. Allows users to map custom keyboard hotkeys globally, choose specific audio output routes, load custom sounds dynamically, and adjust sound settings instantly.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>PySide6 (Qt)</span><span>Windows Audio</span><span>Git</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="desktop systems">
+                    <h3>WinTaskMaster</h3>
+                    <p class="project-subtitle">Windows Process Monitor & RAM Optimizer</p>
+                    <p class="project-desc">A native Windows desktop application built in C# WPF. Interfaces with the Windows API to monitor process loads in real time, automatically throttle CPU-intensive background tasks, and optimize system memory.</p>
+                    <div class="project-tech">
+                        <span>C#</span><span>WPF</span><span>.NET</span><span>Windows API</span><span>SQL</span>
+                    </div>
+                    <span class="project-date">2024</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="web">
+                    <h3>StoreSync</h3>
+                    <p class="project-subtitle">Full-Stack Inventory & Warehouse Manager</p>
+                    <p class="project-desc">A responsive web platform designed to streamline inventory tracking for local businesses. Built with a PHP/MySQL backend, it features dynamic AJAX product search, automated PDF receipt generation, and real-time stock alert thresholds.</p>
+                    <div class="project-tech">
+                        <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>jQuery</span><span>Bootstrap</span>
+                    </div>
+                    <span class="project-date">2024</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="systems">
+                    <h3>QuickNote CLI</h3>
+                    <p class="project-subtitle">C++ SQLite Note Taker</p>
+                    <p class="project-desc">A lightweight, cross-platform command-line utility for developers to take quick logs, secure them with native AES-like encryption in SQLite, and browse notes using simple command filters.</p>
+                    <div class="project-tech">
+                        <span>C++</span><span>SQLite</span><span>CMake</span><span>Cryptography</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="web">
+                    <h3>DevDash</h3>
+                    <p class="project-subtitle">Developer Task & GitHub Dashboard</p>
+                    <p class="project-desc">A clean, dark-themed developer dashboard showcasing dynamic task boards, GitHub commit trackers, and daily progress analytics. Connected to mock APIs for stats visualization.</p>
+                    <div class="project-tech">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>REST APIs</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="systems">
+                    <h3>Battery Monitor</h3>
+                    <p class="project-subtitle">ADB Device Battery Tracker</p>
+                    <p class="project-desc">A helper Python utility that runs in the background, polls the charge level of connected Android devices via Android Debug Bridge (ADB), and sends Telegram alerts when the battery reaches specified bounds.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>ADB</span><span>Telegram Bot API</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+            </div>            </div>
+        </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Education</h2>
+            <div class="education-card glass-card animate-on-scroll">
+                <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+                <div class="edu-content">
+                    <h3>Bachelor of Engineering (B.E.)</h3>
+                    <p class="edu-field">Computer Science Engineering</p>
+                    <p class="edu-school"><i class="fas fa-university"></i> Faculty of Electronic Engineering, Menoufia University — Menouf, Egypt</p>
+                    <p class="edu-date"><i class="fas fa-calendar"></i> Oct 2020 – Aug 2025</p>
+                    <div class="edu-grade"><span class="grade-badge">Grade: B+</span></div>
+                    <div class="edu-coursework">
+                        <h4>Key Coursework</h4>
+                        <div class="coursework-tags">
+                            <span>Artificial Intelligence</span><span>Computer Vision</span>
+                            <span>Data Structures & Algorithms</span><span>Compiler Design</span>
+                            <span>Advanced Operating Systems</span><span>Advanced Embedded Systems</span>
+                            <span>Linear Algebra</span><span>Digital Signal Processing</span>
+                        </div>
+                    </div>
+                    <div class="edu-activities">
+                        <h4>Activities</h4>
+                        <span class="tag">Chess</span><span class="tag">Volleyball</span><span class="tag">Journaling</span><span class="tag">Student Union</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS ============ -->
+    <section class="section section-alt" id="certifications">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Certifications & <span class="accent">Training</span></h2>
+            <div class="certs-grid">
+
+                <div class="cert-group glass-card animate-on-scroll">
+                    <div class="cert-group-header">
+                        <i class="fas fa-brain"></i>
+                        <h3>AI & Data Science</h3>
+                    </div>
+                    <ul class="cert-list">
+                        <li><strong>Huawei:</strong> HCIA Artificial Intelligence</li>
+                        <li><strong>Google:</strong> Introduction to Generative AI</li>
+                        <li><strong>Coursera:</strong> Introduction to Computer Vision and Image Processing</li>
+                        <li><strong>IBM:</strong> What is Data Science? · Python for Data Science, AI & Development</li>
+                        <li><strong>Coursera:</strong> Introduction to Generative AI</li>
+                    </ul>
+                </div>
+
+                <div class="cert-group glass-card animate-on-scroll">
+                    <div class="cert-group-header">
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Education</h2>
+            <div class="education-card glass-card animate-on-scroll">
+                <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+                <div class="edu-content">
+                    <h3>Bachelor of Engineering (B.E.)</h3>
+                    <p class="edu-field">Computer Science & Engineering</p>
+                    <p class="edu-school"><i class="fas fa-university"></i> Minya University — Minya, Egypt</p>
+                    <p class="edu-date"><i class="fas fa-calendar"></i> Oct 2021 – Jul 2025</p>
+                    <div class="edu-grade"><span class="grade-badge">Grade: B+</span></div>
+                    <div class="edu-coursework">
+                        <h4>Key Coursework</h4>
+                        <div class="coursework-tags">
+                            <span>Object-Oriented Programming (C#/C++)</span><span>Desktop GUI Frameworks</span>
+                            <span>Data Structures & Algorithms</span><span>Relational Database Management</span>
+                            <span>Operating Systems</span><span>Web Engineering</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS ============ -->
+    <section class="section section-alt" id="certifications">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Certifications</h2>
+            <div class="certifications-grid">
+
+                <div class="cert-group glass-card animate-on-scroll">
+                    <div class="cert-group-header">
+                        <i class="fab fa-windows"></i>
+                        <h3>Windows & Desktop</h3>
+                    </div>
+                    <ul class="cert-list">
+                        <li><strong>Microsoft:</strong> Programming in C# (.NET Core)</li>
+                        <li><strong>Coursera:</strong> Advanced C++ Object-Oriented Programming</li>
+                        <li><strong>ITI:</strong> Windows Forms & WPF Application Architecture</li>
+                    </ul>
+                </div>
+
+                <div class="cert-group glass-card animate-on-scroll">
+                    <div class="cert-group-header">
+                        <i class="fas fa-server"></i>
+                        <h3>Backend & Web Development</h3>
+                    </div>
+                    <ul class="cert-list">
+                        <li><strong>Oracle:</strong> MySQL Database Administration Specialization</li>
+                        <li><strong>Coursera:</strong> Backend Development with PHP & MySQL</li>
+                        <li><strong>ITI:</strong> Advanced Web Application Architectures</li>
+                    </ul>
+                </div>
+
+                <div class="cert-group glass-card animate-on-scroll">
+                    <div class="cert-group-header">
+                        <i class="fas fa-terminal"></i>
+                        <h3>Systems & Tooling</h3>
+                    </div>
+                    <ul class="cert-list">
+                        <li><strong>Google:</strong> IT Automation with Python Specialization</li>
+                        <li><strong>Coursera:</strong> Git & GitHub Version Control</li>
+                        <li><strong>LearnQuest:</strong> Linux Operating System Fundamentals</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Get In <span class="accent">Touch</span></h2>
+            <div class="contact-content animate-on-scroll">
+                <p class="contact-text">I am open to new opportunities in Windows Software Engineering, Desktop Tool Development, and Full-Stack Web Applications. Let's build something amazing!</p>
+                <div class="contact-cards">
+                    <a href="https://www.linkedin.com/in/robair-nashaat-aa402037b/" target="_blank" class="contact-card glass-card">
+                        <i class="fab fa-linkedin"></i>
+                        <h4>LinkedIn</h4>
+                        <p>robair-nashaat</p>
+                    </a>
+                    <a href="https://github.com/BanditRN" target="_blank" class="contact-card glass-card">
+                        <i class="fab fa-github"></i>
+                        <h4>GitHub</h4>
+                        <p>BanditRN</p>
+                    </a>
+                    <a href="https://t.me/B_N_G" target="_blank" class="contact-card glass-card">
+                        <i class="fab fa-telegram"></i>
+                        <h4>Telegram</h4>
+                        <p>@B_N_G</p>
+                    </a>
+                    <div class="contact-card glass-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Location</h4>
+                        <p>Minya, Egypt</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-logo">Robair <span class="accent">Nashaat</span></p>
+                <p class="footer-tagline">Windows & Full-Stack Developer</p>
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/in/robair-nashaat-aa402037b/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/BanditRN" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://t.me/B_N_G" target="_blank" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                </div>
+                <p class="footer-copy">&copy; 2026 Robair Nashaat. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

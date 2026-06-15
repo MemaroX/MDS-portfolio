@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Maher Digital Solutions — Developer Team Selection Portal. Choose your engineer to load their complete portfolio showcasing GenAI, desktop systems, database design, and compilers.">
+    <title>Maher Digital Solutions | Developer Team Selection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Orbitron & Share Tech Mono fonts for the ultimate gaming/hacker HUD aesthetic -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Share+Tech+Mono&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="portal.css">
+</head>
+<body class="theme-maher">
+
+    <!-- Ambient Vignette & Interactive Grid Background -->
+    <div class="hud-vignette"></div>
+    <div class="hud-grid"></div>
+    <canvas id="portalCanvas"></canvas>
+
+    <div class="portal-container">
+        <!-- ============ HUD HEADER ============ -->
+        <header class="hud-header">
+            <div class="hud-title-wrap">
+                <h1 class="hud-logo">MAHER DIGITAL <span>SOLUTIONS</span></h1>
+                <div class="hud-subtitle">
+                    <span class="system-status"></span> System Core: Online | Portals Loaded
+                </div>
+            </div>
+            <button class="mute-btn" id="muteBtn" aria-label="Toggle audio effects">
+                <i class="fas fa-volume-up"></i> Audio: On
+            </button>
+        </header>
+
+        <!-- ============ MAIN INTERFACE ============ -->
+        <main class="hud-main-grid">
+            
+            <!-- LEFT PANEL: Character Selector Slots -->
+            <section class="selection-panel">
+                <h2 class="panel-header">Select Your Developer</h2>
+                
+                <div class="char-cards-list">
+                    
+                    <!-- SLOT 1: Maher Gomaa Ismaeel (Default Selected) -->
+                    <div class="char-card-slot active" data-dev="maher" role="button" aria-pressed="true">
+                        <div class="char-avatar-frame">
+                            <img class="char-avatar-img" src="https://avatars.githubusercontent.com/u/116512721?v=4" alt="Maher Gomaa Ismaeel">
+                            <div class="scanline-overlay"></div>
+                        </div>
+                        <div class="char-info-summary">
+                            <h3 class="char-card-name">Maher Gomaa <i class="fas fa-microchip" style="font-size: 0.8rem; color: #00e5ff;"></i></h3>
+                            <div class="char-card-title">Lead AI & Software Engineer</div>
+                            <div class="char-card-tags">
+                                <span class="char-tag">AI/ML</span>
+                                <span class="char-tag">GenAI</span>
+                                <span class="char-tag">Full-Stack</span>
+                            </div>
+                        </div>
+                        <i class="fas fa-chevron-right char-select-arrow"></i>
+                    </div>
+
+                    <!-- SLOT 2: Robair Nashaat -->
+                    <div class="char-card-slot" data-dev="robair" role="button" aria-pressed="false">
+                        <div class="char-avatar-frame">
+                            <img class="char-avatar-img" src="https://avatars.githubusercontent.com/u/101980028?v=4" alt="Robair Nashaat">
+                            <div class="scanline-overlay"></div>
+                        </div>
+                        <div class="char-info-summary">
+                            <h3 class="char-card-name">Robair Nashaat <i class="fab fa-windows" style="font-size: 0.8rem; color: #ff6b35;"></i></h3>
+                            <div class="char-card-title">Windows & Full-Stack Developer</div>
+                            <div class="char-card-tags">
+                                <span class="char-tag">C# / .NET</span>
+                                <span class="char-tag">Desktop GUI</span>
+                                <span class="char-tag">PHP</span>
+                            </div>
+                        </div>
+                        <i class="fas fa-chevron-right char-select-arrow"></i>
+                    </div>
+
+                    <!-- SLOT 3: Norhan Sameer -->
+                    <div class="char-card-slot" data-dev="norhan" role="button" aria-pressed="false">
+                        <div class="char-avatar-frame">
+                            <img class="char-avatar-img" src="https://avatars.githubusercontent.com/u/184316217?v=4" alt="Norhan Sameer">
+                            <div class="scanline-overlay"></div>
+                        </div>
+                        <div class="char-info-summary">
+                            <h3 class="char-card-name">Norhan Sameer <i class="fas fa-terminal" style="font-size: 0.8rem; color: #10b981;"></i></h3>
+                            <div class="char-card-title">Systems & Compiler Engineer</div>
+                            <div class="char-card-tags">
+                                <span class="char-tag">C / C++</span>
+                                <span class="char-tag">Compilers</span>
+                                <span class="char-tag">Python</span>
+                            </div>
+                        </div>
+                        <i class="fas fa-chevron-right char-select-arrow"></i>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- RIGHT PANEL: Dynamically Updated HUD Screen -->
+            <section class="display-panel active-glow" id="displayPanel">
+                <!-- Glowing corner decorations for tech hud vibe -->
+                <div class="corner-dec corner-top-left"></div>
+                <div class="corner-dec corner-top-right"></div>
+                <div class="corner-dec corner-bottom-left"></div>
+                <div class="corner-dec corner-bottom-right"></div>
+
+                <div class="display-header">
+                    <div class="display-portrait-frame">
+                        <img class="display-portrait" id="displayPortrait" src="https://avatars.githubusercontent.com/u/116512721?v=4" alt="Active Developer Profile">
+                        <div class="scanline-overlay"></div>
+                    </div>
+                    <div class="display-title-box">
+                        <h3 id="displayName">Maher Gomaa Ismaeel</h3>
+                        <div class="codename" id="displayCodename">THE ARCHITECT</div>
+                        <a href="https://github.com/MemaroX" target="_blank" class="github-link" id="displayGithub">
+                            <i class="fab fa-github"></i> <span>@MemaroX</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Lore / Summary -->
+                <p class="display-bio" id="displayBio">
+                    Lead architect mapping the interface between artificial intelligence and low-level software engines. Certified across IBM, AWS, and Google. Core creator of MDS's production pipelines.
+                </p>
+
+                <!-- Statistics Grid -->
+                <div class="display-stats-section">
+                    <h4 class="stats-title">Developer Stats</h4>
+                    <div id="statsContainer">
+                        <!-- Populated dynamically by portal.js -->
+                    </div>
+                </div>
+
+                <!-- Special Skill Card -->
+                <div class="special-ability-card">
+                    <div class="ability-title" id="abilityName">
+                        <i class="fas fa-bolt"></i> Special Move: Neural Network Override
+                    </div>
+                    <p class="ability-desc" id="abilityDesc">
+                        Can fine-tune and compile language models locally, optimizing weights on a single GPU frame.
+                    </p>
+                </div>
+
+                <!-- Equipped Gear (Top Repositories) -->
+                <div class="equipped-gear-section">
+                    <h4 class="gear-title">Highlighted Gear (Projects)</h4>
+                    <div class="gear-grid" id="gearContainer">
+                        <!-- Populated dynamically by portal.js -->
+                    </div>
+                </div>
+
+                <!-- Deploy/Launch Link -->
+                <div class="deploy-btn-wrap">
+                    <a href="maher.html" class="deploy-btn" id="deployBtn">
+                        Deploy Developer
+                    </a>
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- ============ HUD FOOTER ============ -->
+        <footer class="hud-footer">
+            <span class="hud-footer-branding">&copy; 2026 <span>Maher Digital Solutions</span>. All rights reserved.</span>
+            <span class="pulse">SYS STATUS: ONLINE | HUD MODULE V1.0</span>
+        </footer>
+    </div>
+
+    <!-- Script loading -->
+    <script src="portal.js"></script>
+</body>
+</html>

@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Maher Gomaa Ismaeel — AI & Software Engineer. Portfolio showcasing projects in GenAI, LLM fine-tuning, computer vision, full-stack development, and cybersecurity.">
+    <title>Maher Gomaa Ismaeel | AI & Software Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============ NAVBAR ============ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">M<span class="accent">G</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="portal-link"><i class="fas fa-users"></i> Team Portal</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+        <canvas id="particleCanvas"></canvas>
+        <div class="hero-content">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-name">Maher Gomaa<br><span class="accent">Ismaeel</span></h1>
+            <p class="hero-title" id="typedText"></p>
+            <p class="hero-location"><i class="fas fa-map-marker-alt"></i> Al Minya, Egypt</p>
+            <div class="hero-buttons">
+                <a href="https://linkedin.com/in/maher-gomaa-ismaeel-sayed" target="_blank" class="btn btn-primary"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="https://github.com/MemaroX" target="_blank" class="btn btn-outline"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#projects" class="btn btn-outline"><i class="fas fa-rocket"></i> My Work</a>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+            <div class="mouse"><div class="wheel"></div></div>
+        </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">About <span class="accent">Me</span></h2>
+            <div class="about-grid">
+                <div class="about-text animate-on-scroll">
+                    <p>Versatile <strong>AI & Software Engineer</strong> with a B.E. in Computer Science Engineering (B+ honors) and a proven portfolio spanning AI/ML, full-stack development, systems programming, cybersecurity, and embedded systems.</p>
+                    <p>Experienced in building <strong>production-grade GenAI systems</strong> (RAG, LLM fine-tuning), real-time computer vision applications, and full-stack web/mobile platforms. Active open-source contributor and engineering mentor.</p>
+                    <p>Certified by <strong>Google, IBM, AWS, Huawei, Microsoft, and Red Hat</strong> across AI, cloud, cybersecurity, and programming domains.</p>
+                </div>
+                <div class="about-stats animate-on-scroll">
+                    <div class="stat-card glass-card">
+                        <span class="stat-number" data-count="35">0</span>
+                        <span class="stat-label">Projects Built</span>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <span class="stat-number" data-count="30">0</span>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <span class="stat-number" data-count="10">0</span>
+                        <span class="stat-label">Teams Mentored</span>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <span class="stat-number special">A+</span>
+                        <span class="stat-label">Graduation Project</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section-alt" id="skills">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Technical <span class="accent">Skills</span></h2>
+            <div class="skills-grid">
+
+                <div class="skill-card glass-card animate-on-scroll">
+                    <div class="skill-icon"><i class="fas fa-brain"></i></div>
+                    <h3>AI & Machine Learning</h3>
+                    <div class="skill-tags">
+                        <span class="tag">LLMs</span><span class="tag">RAG</span><span class="tag">Fine-Tuning (QLoRA/LoRA/PEFT)</span>
+                        <span class="tag">Deep Learning</span><span class="tag">CNNs</span><span class="tag">Transformers</span>
+                        <span class="tag">Computer Vision</span><span class="tag">NLP</span><span class="tag">Prompt Engineering</span>
+                        <span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">PyTorch</span>
+                        <span class="tag">Scikit-learn</span><span class="tag">Hugging Face</span><span class="tag">LangChain</span>
+                        <span class="tag">OpenCV</span><span class="tag">Pandas</span><span class="tag">NumPy</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card animate-on-scroll">
+                    <div class="skill-icon"><i class="fas fa-code"></i></div>
+                    <h3>Software Engineering</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Python</span><span class="tag">C++</span><span class="tag">C</span>
+                        <span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">SQL</span>
+                        <span class="tag">Java</span><span class="tag">Kotlin</span><span class="tag">Dart</span>
+                        <span class="tag">Assembly (NASM)</span>
+                        <span class="tag">FastAPI</span><span class="tag">Flask</span><span class="tag">Node.js</span>
+                        <span class="tag">React.js</span><span class="tag">Flutter</span><span class="tag">Electron</span>
+                        <span class="tag">PostgreSQL</span><span class="tag">SQLite</span>
+                        <span class="tag">Docker</span><span class="tag">Git</span><span class="tag">AWS</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card animate-on-scroll">
+                    <div class="skill-icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3>Cybersecurity</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Network Security</span><span class="tag">Threat Detection</span>
+                        <span class="tag">Phishing Analysis</span><span class="tag">Breach Response</span>
+                        <span class="tag">Security Auditing</span><span class="tag">Linux Hardening</span>
+                        <span class="tag">SSL/TLS</span><span class="tag">Cyber Defense</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card animate-on-scroll">
+                    <div class="skill-icon"><i class="fas fa-users"></i></div>
+                    <h3>Soft Skills</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Project Management</span><span class="tag">Technical Mentoring</span>
+                        <span class="tag">Technical Writing</span><span class="tag">Team Leadership</span>
+                        <span class="tag">Critical Thinking</span><span class="tag">Presentation Design</span>
+                        <span class="tag">Problem Solving</span><span class="tag">Agile</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Professional <span class="accent">Experience</span></h2>
+            <div class="timeline">
+
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <h3>GenAI Engineer Trainee</h3>
+                            <span class="timeline-company">Ghaymah Cloud</span>
+                        </div>
+                        <div class="timeline-meta">
+                            <span><i class="fas fa-calendar"></i> Jul 2025 – Jan 2026</span>
+                            <span><i class="fas fa-location-dot"></i> Remote</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Architected and deployed a <strong>production-ready RAG system</strong> using LangChain, FastAPI, and sentence-transformers with a two-stage retrieval pipeline (vector search + CrossEncoder re-ranking).</li>
+                            <li>Transformed unstructured cloud documentation into an <strong>interactive AI-driven Q&A interface</strong>, significantly reducing manual data retrieval time.</li>
+                            <li>Designed iterative prompt templates and system prompts, benchmarking AI responses against source documentation.</li>
+                            <li>Integrated backend LLM infrastructure with a <strong>Dockerized deployment pipeline</strong> on Ghaymah Cloud.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <h3>Graduation Project Consultant / AI & Engineering Mentor</h3>
+                            <span class="timeline-company">ProGrad Support · Freelance</span>
+                        </div>
+                        <div class="timeline-meta">
+                            <span><i class="fas fa-calendar"></i> Jul 2024 – Present</span>
+                            <span><i class="fas fa-location-dot"></i> Remote</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li><strong>Mentored 10+ undergraduate engineering teams</strong> in AI, embedded systems, and software capstone projects.</li>
+                            <li>Provided guidance in proposal writing, implementation planning, documentation, presentation design, and viva preparation.</li>
+                            <li>Engineered a <strong>full-stack CRM system</strong> (Ka3boul CRM) using FastAPI, React.js, TypeScript, PostgreSQL, and Electron.</li>
+                            <li>Published technical articles on Python development best practices.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <h3>Internship Trainee</h3>
+                            <span class="timeline-company">Information Technology Institute (ITI)</span>
+                        </div>
+                        <div class="timeline-meta">
+                            <span><i class="fas fa-calendar"></i> Jul 2024 – Sep 2024</span>
+                            <span><i class="fas fa-location-dot"></i> Shebin El Kom, Egypt</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Completed intensive hands-on training in Python programming, system automation, and secure systems architecture.</li>
+                            <li>Applied automation skills to real-world IT scripting workflows and system administration tasks.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <h3>Student Union Member</h3>
+                            <span class="timeline-company">Faculty of Electronic Engineering, Menoufia University</span>
+                        </div>
+                        <div class="timeline-meta">
+                            <span><i class="fas fa-calendar"></i> Oct 2021 – Oct 2023</span>
+                            <span><i class="fas fa-location-dot"></i> Menouf, Egypt</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Served as an active student union member for 2 years, contributing to event organization, project management, and student community engagement.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section-alt" id="projects">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">All <span class="accent">Projects</span></h2>
+
+            <div class="project-filters animate-on-scroll">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ai">AI / ML</button>
+                <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+                <button class="filter-btn" data-filter="systems">Systems</button>
+                <button class="filter-btn" data-filter="security">Security</button>
+                <button class="filter-btn" data-filter="desktop">Desktop / GUI</button>
+                <button class="filter-btn" data-filter="embedded">Embedded / IoT</button>
+                <button class="filter-btn" data-filter="tools">Tools & Utilities</button>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- ================================ -->
+                <!-- ========= AI / ML ============= -->
+                <!-- ================================ -->
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai security">
+                    <div class="project-badge">A+ Graduation Project</div>
+                    <h3>AiSecSys</h3>
+                    <p class="project-subtitle">AI Smart Security System for Sensitive Environments</p>
+                    <p class="project-desc">Comprehensive AI-driven security ecosystem combining computer vision with threat detection for real-time surveillance. Emotion detection and suspicious behavior identification using TensorFlow & OpenCV, Flask dashboard with Telegram-integrated alerting.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>TensorFlow</span><span>OpenCV</span><span>Flask</span>
+                    </div>
+                    <span class="project-date">Jul 2024 – Jul 2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai">
+                    <h3>GoldenHR</h3>
+                    <p class="project-subtitle">LLM Fine-Tuning for ATS Skill Inference</p>
+                    <p class="project-desc">Fine-tuned SmolLM2-360M using 4-bit QLoRA on a custom dataset of 113 technology-skill mappings achieving 92.9% token accuracy. Built a complete ATS prototype with Streamlit that infers implicit technology stacks from resumes.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Hugging Face</span><span>PEFT</span><span>QLoRA</span><span>Streamlit</span>
+                    </div>
+                    <span class="project-date">2026</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai">
+                    <h3>Menari</h3>
+                    <p class="project-subtitle">LLM Development from Scratch</p>
+                    <p class="project-desc">Multi-phased project implementing all core transformer components from scratch: tokenization, embedding, positional encoding, self-attention, feed-forward networks, layer normalization, and decoder-only architecture. Assembled a functional small-scale language model.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>NumPy</span>
+                    </div>
+                    <span class="project-date">Aug 2022 – Present</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai fullstack">
+                    <h3>Ghaymah Docs RAG API</h3>
+                    <p class="project-subtitle">Production RAG Pipeline</p>
+                    <p class="project-desc">Production-grade RAG API with a two-stage retrieval process: vector search using sentence-transformers followed by CrossEncoder re-ranking. Dockerized for cloud deployment with HTML-based quality visualization.</p>
+                    <div class="project-tech">
+                        <span>FastAPI</span><span>LangChain</span><span>sentence-transformers</span><span>Docker</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai">
+                    <h3>Genero Toolkit</h3>
+                    <p class="project-subtitle">Multi-Function AI Application</p>
+                    <p class="project-desc">Multi-functional AI toolkit: YouTube video summarization (T5-small), PDF question answering (MobileBERT), and sentiment analysis (BERTweet). Optimized for ~300MB footprint with Gradio UI.</p>
+                    <div class="project-tech">
+                        <span>Hugging Face</span><span>Gradio</span><span>T5</span><span>MobileBERT</span><span>BERTweet</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai security">
+                    <h3>AegisPhish</h3>
+                    <p class="project-subtitle">AI-Powered Phishing Email Detector</p>
+                    <p class="project-desc">Advanced phishing email detector using Random Forest and Gradient Boosting classifiers with comprehensive feature engineering: header analysis, content analysis, URL reputation scoring, and domain analysis.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Flask</span><span>Scikit-learn</span><span>Pandas</span><span>BeautifulSoup4</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai desktop">
+                    <h3>Image Processing & CV Suite</h3>
+                    <p class="project-subtitle">Desktop Computer Vision Application</p>
+                    <p class="project-desc">Comprehensive desktop application for image filters: low-pass, high-pass, mean, median, Roberts/Prewitt/Sobel edge detectors, morphological operations, Hough transform, and thresholding.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>OpenCV</span><span>Tkinter</span><span>NumPy</span>
+                    </div>
+                    <span class="project-date">2024</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai">
+                    <h3>Handwritten Digit Recognition</h3>
+                    <p class="project-subtitle">MNIST Neural Network Classifier</p>
+                    <p class="project-desc">Neural network model for handwritten digit classification achieving 93% accuracy on the MNIST dataset. Final project for Computer Vision course.</p>
+                    <div class="project-tech">
+                        <span>TensorFlow</span><span>Keras</span><span>NumPy</span><span>Matplotlib</span>
+                    </div>
+                    <span class="project-date">2024</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai">
+                    <h3>Loan Default Prediction</h3>
+                    <p class="project-subtitle">Data Preprocessing Pipeline</p>
+                    <p class="project-desc">Robust data preprocessing and feature engineering pipeline for the UCI German Credit dataset: data cleaning, one-hot encoding, StandardScaler normalization, and custom feature extraction.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Scikit-learn</span><span>Pandas</span>
+                    </div>
+                    <span class="project-date">2024</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="ai">
+                    <h3>Telegram Menari</h3>
+                    <p class="project-subtitle">Anonymous Chat Bot & Encrypted Logger</p>
+                    <p class="project-desc">Two applications: an anonymous Telegram relay bot forwarding messages without revealing identities, and a secure chat logger using AES-256 encryption for protected conversation storage.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Telegram Bot API</span><span>AES-256</span><span>Cryptography</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <!-- ================================ -->
+                <!-- ======= FULL-STACK ============ -->
+                <!-- ================================ -->
+
+                <div class="project-card glass-card animate-on-scroll" data-category="fullstack">
+                    <h3>Ka3boul CRM System</h3>
+                    <p class="project-subtitle">Full-Stack Business Platform</p>
+                    <p class="project-desc">Premium CRM platform for startups with universal Web & Desktop (Electron) experience. Features: real-time analytics dashboard, dynamic lead management, customer directory with VIP tracking, sales pipeline, and invoice management.</p>
+                    <div class="project-tech">
+                        <span>FastAPI</span><span>React.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Electron</span>
+                    </div>
+                    <span class="project-date">Mar 2026 – Present</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="fullstack">
+                    <h3>Islami</h3>
+                    <p class="project-subtitle">Full-Stack Islamic Mobile Application</p>
+                    <p class="project-desc">High-performance Islamic digital companion with full Arabic RTL UI: prayer tracking with statistics, GPS-accurate prayer times, Quran audio streaming, Qibla compass, Tasbih & Azkar, and Ummah social community.</p>
+                    <div class="project-tech">
+                        <span>Flutter/Dart</span><span>FastAPI</span><span>SQLAlchemy</span><span>JWT</span><span>Argon2</span>
+                    </div>
+                    <span class="project-date">2025 – Present</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="fullstack">
+                    <h3>Noura</h3>
+                    <p class="project-subtitle">Course Recommendation System</p>
+                    <p class="project-desc">Sophisticated recommendation engine for CSE students with dynamic scoring algorithms, exact & partial skill matching, user profiling with SQLite persistence, and externalized JSON data.</p>
+                    <div class="project-tech">
+                        <span>Java 17</span><span>Maven</span><span>SQLite</span><span>JUnit 5</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="security fullstack">
+                    <h3>httpx-gui</h3>
+                    <p class="project-subtitle">Cybersecurity Tool GUI</p>
+                    <p class="project-desc">Web-based GUI for the httpx CLI tool with real-time output via WebSocket, comprehensive flag integration, and cross-platform support.</p>
+                    <div class="project-tech">
+                        <span>FastAPI</span><span>React.js</span><span>WebSocket</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="fullstack">
+                    <div class="project-badge">Open Source</div>
+                    <h3>Nanocoder</h3>
+                    <p class="project-subtitle">CLI Coding Agent</p>
+                    <p class="project-desc">Contributing to a local-first CLI coding agent supporting multiple AI providers (Ollama, OpenRouter, LM Studio, Gemini) with tool calling, MCP server integration, and VS Code extension.</p>
+                    <div class="project-tech">
+                        <span>TypeScript</span><span>Node.js</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="fullstack">
+                    <h3>MixDarkoX</h3>
+                    <p class="project-subtitle">Tactical Task Management System</p>
+                    <p class="project-desc">Advanced, high-performance task management system with a tactical aesthetic. Unified interface for tracking directives, managing mission stages, and analyzing system telemetry across both Web and Terminal.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>FastAPI</span><span>HTML/CSS/JS</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="fullstack">
+                    <h3>Store</h3>
+                    <p class="project-subtitle">E-Commerce Web Application</p>
+                    <p class="project-desc">Modern e-commerce web application with product listing, shopping cart functionality, and user authentication & authorization built with ASP.NET Core MVC.</p>
+                    <div class="project-tech">
+                        <span>ASP.NET Core</span><span>C#</span><span>MVC</span><span>SQL Server</span>
+                    </div>
+                    <span class="project-date">2024</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="fullstack">
+                    <h3>TaskSchedulerApp</h3>
+                    <p class="project-subtitle">Web-Based Task Management</p>
+                    <p class="project-desc">Modern web application for task management and scheduling with CRUD operations, due dates, and an intuitive UI built with ASP.NET Core MVC.</p>
+                    <div class="project-tech">
+                        <span>ASP.NET Core</span><span>C#</span><span>MVC</span><span>Entity Framework</span>
+                    </div>
+                    <span class="project-date">2024</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="fullstack tools">
+                    <h3>MarkdownViewer</h3>
+                    <p class="project-subtitle">Interactive Web-Based Markdown Editor</p>
+                    <p class="project-desc">Powerful web-based Markdown editor with live preview, file loading/saving, and a seamless editing experience for writing and previewing Markdown files.</p>
+                    <div class="project-tech">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <!-- ================================ -->
+                <!-- ======== SYSTEMS ============== -->
+                <!-- ================================ -->
+
+                <div class="project-card glass-card animate-on-scroll" data-category="systems">
+                    <h3>Za3bolaDB</h3>
+                    <p class="project-subtitle">Custom NoSQL Document Database</p>
+                    <p class="project-desc">High-performance, secure, multi-threaded NoSQL document database from scratch. Features: SSL/TLS encryption, O(1) append-only persistence, deep querying with dot notation, interactive CLI with tab autocompletion.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>SSL/TLS</span><span>Threading</span><span>Cryptography</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="systems">
+                    <h3>Vortex</h3>
+                    <p class="project-subtitle">Zero-Dependency Async Web Framework</p>
+                    <p class="project-desc">High-performance, zero-dependency web framework built entirely on Python's asyncio. Features: regex-based routing, automatic JSON serialization, static file hosting with MIME detection, native Za3bolaDB ODM integration.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>asyncio</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="systems">
+                    <h3>Menari OS</h3>
+                    <p class="project-subtitle">Hobby Operating System from Scratch</p>
+                    <p class="project-desc">Built a hobby operating system from the ground up: multi-stage bootloader (MBR), second-stage loader, and minimal kernel in x86 Assembly & C. Tested using QEMU emulation.</p>
+                    <div class="project-tech">
+                        <span>Assembly (NASM)</span><span>C</span><span>Python</span><span>QEMU</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="systems">
+                    <h3>C++ Compiler (Lexer)</h3>
+                    <p class="project-subtitle">Lexical Analyzer</p>
+                    <p class="project-desc">C++ lexical analyzer in Python with comprehensive tokenization and unit test coverage.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>pytest</span>
+                    </div>
+                    <span class="project-date">2024</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="systems">
+                    <h3>Python FSA</h3>
+                    <p class="project-subtitle">Finite State Automata Library</p>
+                    <p class="project-desc">Elegant Python library for exploration, manipulation, and visualization of Deterministic (DFA) and Nondeterministic (NFA) Finite Automata. Framework for defining, analyzing, and visualizing computational logic.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Automata Theory</span><span>Visualization</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="systems tools">
+                    <h3>NullInit</h3>
+                    <p class="project-subtitle">Project Scaffolding Engine</p>
+                    <p class="project-desc">Advanced, opinionated project scaffolding tool that generates complete, best-practice project structures from curated templates. Interactive wizard and single-command initialization.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>CLI</span><span>Templates</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <!-- ================================ -->
+                <!-- ======== SECURITY ============= -->
+                <!-- ================================ -->
+
+                <div class="project-card glass-card animate-on-scroll" data-category="security">
+                    <h3>Greaver</h3>
+                    <p class="project-subtitle">Reaver GUI for Wi-Fi Security Testing</p>
+                    <p class="project-desc">Graphical user interface for the Reaver Wi-Fi security testing tool, making WPS vulnerability assessment accessible to beginners through an intuitive Python GUI.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Linux</span><span>GUI</span>
+                    </div>
+                    <span class="project-date">Oct 2025 – Present</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="security">
+                    <h3>A.R.C</h3>
+                    <p class="project-subtitle">Network Reconnaissance & Security Scanner</p>
+                    <p class="project-desc">Security reconnaissance toolkit featuring ARP network scanning for device discovery and hidden Wi-Fi network scanner for detecting concealed wireless networks.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Scapy</span><span>Network Security</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="security tools">
+                    <h3>Anti-Shorten Links</h3>
+                    <p class="project-subtitle">URL Safety Checker</p>
+                    <p class="project-desc">URL safety verification tool that traces redirect chains, integrates with VirusTotal API for malware detection, and provides safety analysis for each intermediate URL in redirect chains.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>VirusTotal API</span><span>Requests</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="security tools">
+                    <h3>ScreenFreezer</h3>
+                    <p class="project-subtitle">Educational Security Tool</p>
+                    <p class="project-desc">Educational security demonstration tool exploring screen manipulation techniques. Built for cybersecurity awareness and understanding system-level interactions.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Windows API</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <!-- ================================ -->
+                <!-- ====== DESKTOP / GUI ========== -->
+                <!-- ================================ -->
+
+                <div class="project-card glass-card animate-on-scroll" data-category="desktop">
+                    <h3>SoundBox</h3>
+                    <p class="project-subtitle">Soundboard Application</p>
+                    <p class="project-desc">Feature-rich soundboard application with customizable global hotkeys, audio playback controls, and an intuitive interface for managing and triggering sound effects instantly.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>PySide6/Qt</span><span>Audio</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="desktop">
+                    <h3>TodoAppy</h3>
+                    <p class="project-subtitle">Desktop To-Do App with User Management</p>
+                    <p class="project-desc">Desktop task manager with user authentication, CRUD operations for tasks, and persistent data storage. Features login system, task forms, and database integration.</p>
+                    <div class="project-tech">
+                        <span>C#</span><span>Windows Forms</span><span>LINQ to SQL</span>
+                    </div>
+                    <span class="project-date">2024</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="desktop">
+                    <h3>TicTacToe</h3>
+                    <p class="project-subtitle">Classic Game — Windows Forms</p>
+                    <p class="project-desc">Desktop Tic-Tac-Toe game with two-player mode, automatic win/draw detection, reset functionality, and a clean graphical interface.</p>
+                    <div class="project-tech">
+                        <span>C#</span><span>Windows Forms</span><span>.NET</span>
+                    </div>
+                    <span class="project-date">2024</span>
+                </div>
+
+                <!-- ================================ -->
+                <!-- ===== EMBEDDED / IoT ========== -->
+                <!-- ================================ -->
+
+                <div class="project-card glass-card animate-on-scroll" data-category="embedded">
+                    <h3>Project A.E.G.I.S</h3>
+                    <p class="project-subtitle">Autonomous Environment & General Integrated Security</p>
+                    <p class="project-desc">Smart home security system leveraging modern microcontroller architecture to create a "caring" environment with proactive safety measures, accessible interfaces, and environmental monitoring.</p>
+                    <div class="project-tech">
+                        <span>Arduino</span><span>C++</span><span>Sensors</span><span>IoT</span>
+                    </div>
+                    <span class="project-date">2024</span>
+                </div>
+
+                <!-- ================================ -->
+                <!-- ===== TOOLS & UTILITIES ======= -->
+                <!-- ================================ -->
+
+                <div class="project-card glass-card animate-on-scroll" data-category="tools">
+                    <h3>Battery Monitor</h3>
+                    <p class="project-subtitle">Android Battery Tracker with Telegram Alerts</p>
+                    <p class="project-desc">Remote battery monitoring tool for Android devices with Telegram notifications at configurable charge thresholds (e.g., 100% charged). Efficient background tracking.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Telegram Bot API</span><span>ADB</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="tools">
+                    <h3>API Key Verifier</h3>
+                    <p class="project-subtitle">Gemini API Key Validator</p>
+                    <p class="project-desc">Utility tool to verify the validity of Google Gemini API keys by attempting content generation calls and listing available models for the provided key.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Google Gemini API</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="tools">
+                    <h3>G6PD Drug Checker</h3>
+                    <p class="project-subtitle">Medical Safety Lookup Tool</p>
+                    <p class="project-desc">Utility application to check drug safety for patients with G6PD deficiency, providing quick lookups against a database of medications and their risk levels.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+                <div class="project-card glass-card animate-on-scroll" data-category="tools">
+                    <h3>Copper-Beacon</h3>
+                    <p class="project-subtitle">Network Discovery & Monitoring</p>
+                    <p class="project-desc">Network utility tool for device discovery, beacon monitoring, and connectivity diagnostics on local networks.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Networking</span>
+                    </div>
+                    <span class="project-date">2025</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Education</h2>
+            <div class="education-card glass-card animate-on-scroll">
+                <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+                <div class="edu-content">
+                    <h3>Bachelor of Engineering (B.E.)</h3>
+                    <p class="edu-field">Computer Science Engineering</p>
+                    <p class="edu-school"><i class="fas fa-university"></i> Faculty of Electronic Engineering, Menoufia University — Menouf, Egypt</p>
+                    <p class="edu-date"><i class="fas fa-calendar"></i> Oct 2020 – Aug 2025</p>
+                    <div class="edu-grade"><span class="grade-badge">Grade: B+</span></div>
+                    <div class="edu-coursework">
+                        <h4>Key Coursework</h4>
+                        <div class="coursework-tags">
+                            <span>Artificial Intelligence</span><span>Computer Vision</span>
+                            <span>Data Structures & Algorithms</span><span>Compiler Design</span>
+                            <span>Advanced Operating Systems</span><span>Advanced Embedded Systems</span>
+                            <span>Linear Algebra</span><span>Digital Signal Processing</span>
+                        </div>
+                    </div>
+                    <div class="edu-activities">
+                        <h4>Activities</h4>
+                        <span class="tag">Chess</span><span class="tag">Volleyball</span><span class="tag">Journaling</span><span class="tag">Student Union</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS ============ -->
+    <section class="section section-alt" id="certifications">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Certifications & <span class="accent">Training</span></h2>
+            <div class="certs-grid">
+
+                <div class="cert-group glass-card animate-on-scroll">
+                    <div class="cert-group-header">
+                        <i class="fas fa-brain"></i>
+                        <h3>AI & Data Science</h3>
+                    </div>
+                    <ul class="cert-list">
+                        <li><strong>Huawei:</strong> HCIA Artificial Intelligence</li>
+                        <li><strong>Google:</strong> Introduction to Generative AI</li>
+                        <li><strong>Coursera:</strong> Introduction to Computer Vision and Image Processing</li>
+                        <li><strong>IBM:</strong> What is Data Science? · Python for Data Science, AI & Development</li>
+                        <li><strong>Coursera:</strong> Introduction to Generative AI</li>
+                    </ul>
+                </div>
+
+                <div class="cert-group glass-card animate-on-scroll">
+                    <div class="cert-group-header">
+                        <i class="fas fa-shield-halved"></i>
+                        <h3>Cybersecurity</h3>
+                    </div>
+                    <ul class="cert-list">
+                        <li><strong>Google:</strong> Cybersecurity Professional Certificate (8-course specialization)</li>
+                        <li><strong>Google:</strong> Automate Cybersecurity Tasks with Python</li>
+                        <li><strong>Google:</strong> Connect & Protect: Networks and Network Security</li>
+                        <li><strong>Google:</strong> Tools of the Trade: Linux and SQL</li>
+                        <li><strong>Google:</strong> Play It Safe: Manage Security Risks</li>
+                        <li><strong>Google:</strong> Foundations of Cybersecurity</li>
+                        <li><strong>IBM:</strong> Cybersecurity Capstone: Breach Response Case Studies</li>
+                        <li><strong>Coursera:</strong> Compliance Framework & System Administration</li>
+                        <li><strong>Coursera:</strong> Roles, Processes & OS Security</li>
+                        <li><strong>Coursera:</strong> Introduction to Cybersecurity Tools & Cyber Attacks</li>
+                        <li><strong>ITI:</strong> Introduction to Network Security</li>
+                    </ul>
+                </div>
+
+                <div class="cert-group glass-card animate-on-scroll">
+                    <div class="cert-group-header">
+                        <i class="fas fa-cloud"></i>
+                        <h3>Cloud & Infrastructure</h3>
+                    </div>
+                    <ul class="cert-list">
+                        <li><strong>AWS:</strong> Cloud Technical Essentials · Serverless Applications · Migrating to AWS Cloud</li>
+                        <li><strong>IBM:</strong> Private Cloud Management on IBM Power Systems</li>
+                        <li><strong>Red Hat/IBM:</strong> Linux & Private Cloud Administration Specialization</li>
+                        <li><strong>LearnQuest:</strong> Linux Fundamentals</li>
+                        <li><strong>Microsoft:</strong> Introduction to Azure</li>
+                        <li><strong>Coursera:</strong> Configuration Management and the Cloud</li>
+                    </ul>
+                </div>
+
+                <div class="cert-group glass-card animate-on-scroll">
+                    <div class="cert-group-header">
+                        <i class="fas fa-terminal"></i>
+                        <h3>Programming & Automation</h3>
+                    </div>
+                    <ul class="cert-list">
+                        <li><strong>Google/Coursera:</strong> IT Automation with Python Specialization (6-course)</li>
+                        <li><strong>Coursera:</strong> Automating Real-World Tasks with Python · Using Python to Interact with the OS</li>
+                        <li><strong>Coursera:</strong> Troubleshooting &amp; Debugging · Introduction to Git and GitHub</li>
+                        <li><strong>Coursera:</strong> Crash Course on Python</li>
+                        <li><strong>University of Michigan:</strong> Python Data Structures · Programming for Everybody</li>
+                        <li><strong>Dartmouth College:</strong> C Programming (3-course series)</li>
+                        <li><strong>Microsoft:</strong> Programming Using Python · Python Intermediate Level</li>
+                        <li><strong>ITI:</strong> Python Programming Basics · Database Fundamentals</li>
+                    </ul>
+                </div>
+
+                <div class="cert-group glass-card animate-on-scroll">
+                    <div class="cert-group-header">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Leadership & Professional Development</h3>
+                    </div>
+                    <ul class="cert-list">
+                        <li><strong>Stanford University:</strong> Introduction to Mathematical Thinking</li>
+                        <li><strong>Rice University:</strong> Self Awareness and the Effective Leader</li>
+                        <li><strong>University of Minnesota:</strong> Creative Problem Solving</li>
+                        <li><strong>Simplilearn:</strong> Introduction to Project Management</li>
+                        <li><strong>HP LIFE:</strong> Strategic Planning</li>
+                        <li><strong>Alison:</strong> Introduction to Quality Management</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Get In <span class="accent">Touch</span></h2>
+            <div class="contact-content animate-on-scroll">
+                <p class="contact-text">I'm open to new opportunities in AI Engineering, GenAI, Full-Stack Development, and Cybersecurity. Let's connect!</p>
+                <div class="contact-cards">
+                    <a href="https://linkedin.com/in/maher-gomaa-ismaeel-sayed" target="_blank" class="contact-card glass-card">
+                        <i class="fab fa-linkedin"></i>
+                        <h4>LinkedIn</h4>
+                        <p>maher-gomaa-ismaeel-sayed</p>
+                    </a>
+                    <a href="https://github.com/MemaroX" target="_blank" class="contact-card glass-card">
+                        <i class="fab fa-github"></i>
+                        <h4>GitHub</h4>
+                        <p>MemaroX</p>
+                    </a>
+                    <div class="contact-card glass-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Location</h4>
+                        <p>Al Minya, Egypt</p>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <i class="fas fa-language"></i>
+                        <h4>Languages</h4>
+                        <p>Arabic (Native) · English (Working)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-logo">Maher Gomaa <span class="accent">Ismaeel</span></p>
+                <p class="footer-tagline">AI & Software Engineer</p>
+                <div class="footer-socials">
+                    <a href="https://linkedin.com/in/maher-gomaa-ismaeel-sayed" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/MemaroX" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+                <p class="footer-copy">&copy; 2026 Maher Gomaa Ismaeel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
