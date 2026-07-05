@@ -45,6 +45,8 @@
                 color = '255, 107, 53'; // robair orange
             } else if (document.body.classList.contains('theme-norhan')) {
                 color = '16, 185, 129'; // norhan green
+            } else if (document.body.classList.contains('theme-peter')) {
+                color = '245, 158, 11'; // peter gold
             }
             ctx.beginPath();
             ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
@@ -68,6 +70,8 @@
             color = '255, 107, 53'; // robair orange
         } else if (document.body.classList.contains('theme-norhan')) {
             color = '16, 185, 129'; // norhan green
+        } else if (document.body.classList.contains('theme-peter')) {
+            color = '245, 158, 11'; // peter gold
         }
         for (let a = 0; a < particles.length; a++) {
             for (let b = a + 1; b < particles.length; b++) {

@@ -105,6 +105,8 @@
                 color = '255, 107, 53'; // orange
             } else if (document.body.classList.contains('theme-norhan')) {
                 color = '16, 185, 129'; // green
+            } else if (document.body.classList.contains('theme-peter')) {
+                color = '245, 158, 11'; // gold
             }
             ctx.beginPath();
             ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
@@ -128,6 +130,8 @@
             color = '255, 107, 53';
         } else if (document.body.classList.contains('theme-norhan')) {
             color = '16, 185, 129';
+        } else if (document.body.classList.contains('theme-peter')) {
+            color = '245, 158, 11';
         }
         for (let a = 0; a < particles.length; a++) {
             for (let b = a + 1; b < particles.length; b++) {
@@ -239,6 +243,31 @@
             ],
             themeClass: "theme-norhan",
             link: "norhan.html"
+        },
+        peter: {
+            name: "Peter Adel",
+            codename: "THE NEXUS",
+            title: "Frontend & Mobile Engineer",
+            github: "PatataSama",
+            githubUrl: "https://github.com/PatataSama",
+            portrait: "https://avatars.githubusercontent.com/u/141175077?v=4",
+            bio: "Frontend and mobile architecture catalyst. Builds interactive, production-ready applications with highly customized responsive layouts, sleek state flows, and modular design systems.",
+            abilityName: "Universal State Sync",
+            abilityDesc: "Binds cross-platform state stores instantly, reducing latency in real-time updates and synchronization pipelines.",
+            stats: {
+                "Frontend Architecture": 94,
+                "Mobile App Development": 90,
+                "UI/UX & Interactions": 92,
+                "TypeScript / React": 95,
+                "API & Integration": 88
+            },
+            projects: [
+                { name: "MovieApp", desc: "Media Streaming Explorer", tech: "React / TMDB API / Tailwind" },
+                { name: "Online-Store", desc: "E-Commerce Core & Checkout", tech: "TypeScript / Node.js / CSS" },
+                { name: "Gym-App", desc: "Workout Planner & Tracker", tech: "React Native / State Systems" }
+            ],
+            themeClass: "theme-peter",
+            link: "peter.html"
         }
     };
 
@@ -246,6 +275,8 @@
     const slots = document.querySelectorAll('.char-card-slot');
     const displayPanel = document.getElementById('displayPanel');
     const muteBtn = document.getElementById('muteBtn');
+    const scanlineToggleBtn = document.getElementById('scanlineToggleBtn');
+    let scanlinesEnabled = true;
 
     // DOM Elements to update dynamically
     const portraitImg = document.getElementById('displayPortrait');
@@ -266,6 +297,9 @@
         // Apply theme changes to body
         document.body.className = '';
         document.body.classList.add(data.themeClass);
+        if (!scanlinesEnabled) {
+            document.body.classList.add('scanlines-off');
+        }
 
         // Flash/fade effect on display panel
         displayPanel.style.opacity = '0.3';
@@ -384,6 +418,21 @@
             playSound('hover');
         }
     });
+
+    // Scanline Toggle
+    if (scanlineToggleBtn) {
+        scanlineToggleBtn.addEventListener('click', () => {
+            scanlinesEnabled = !scanlinesEnabled;
+            if (scanlinesEnabled) {
+                document.body.classList.remove('scanlines-off');
+                scanlineToggleBtn.innerHTML = `<i class="fas fa-bars"></i> Scanlines: On`;
+            } else {
+                document.body.classList.add('scanlines-off');
+                scanlineToggleBtn.innerHTML = `<i class="fas fa-eye-slash"></i> Scanlines: Off`;
+            }
+            playSound('hover');
+        });
+    }
 
     // Initial Load default developer (Maher Gomaa)
     loadDeveloper('maher');

@@ -1099,3 +1099,10 @@ body.theme-norhan {
     --accent-mid: #00c853;
     --shadow-glow: 0 0 30px rgba(16, 185, 129, 0.08);
 }
+
+body.theme-peter {
+    --accent-start: #f59e0b;
+    --accent-end: #ea580c;
+    --accent-mid: #d97706;
+    --shadow-glow: 0 0 30px rgba(245, 158, 11, 0.08);
+}
