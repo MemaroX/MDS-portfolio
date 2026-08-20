@@ -108,6 +108,7 @@ body.scanlines-off::before {
     align-items: center;
     border-bottom: 1px solid var(--border-color);
     padding-bottom: 1.5rem;
+    padding-top: 1.5rem;
     margin-bottom: 2.5rem;
 }
 
@@ -617,9 +618,17 @@ body.scanlines-off::before {
 }
 
 .deploy-btn {
-    display: block;
-    width: 100%;
+    /* 1. New Centering & Spacing Rules */
+    display: flex;
+    justify-content: center;
+    align-items: center;
     text-align: center;
+    text-decoration: none; /* Removes the ugly default underline */
+    line-height: 1.4; /* Adds breathing room if text wraps to two lines */
+    box-sizing: border-box; /* Prevents padding from breaking the 100% width */
+    
+    /* 2. Your Existing Design Rules */
+    width: 100%;
     background: linear-gradient(135deg, rgba(var(--dev-accent-rgb), 0.1), rgba(var(--dev-accent-rgb), 0.25));
     border: 1.5px solid var(--dev-accent);
     color: #fff;
